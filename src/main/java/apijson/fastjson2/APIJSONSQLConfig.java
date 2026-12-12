@@ -54,14 +54,15 @@ public class APIJSONSQLConfig<T> extends apijson.framework.APIJSONSQLConfig<T, J
 	}
 
 
-	/**
-	 * 获取SQL配置
-	 *
+	/**获取SQL配置
+	 * @param method
 	 * @param table
 	 * @param alias
 	 * @param request
+	 * @param joinList
 	 * @param isProcedure
 	 * @return
+	 * @param <T>
 	 * @throws Exception
 	 */
 	public static <T> SQLConfig<T, JSONObject, JSONArray> newSQLConfig(
