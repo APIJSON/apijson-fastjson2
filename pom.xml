@@ -5,7 +5,7 @@
 
 	<groupId>apijson.fastjson2</groupId>
 	<artifactId>apijson-fastjson2</artifactId>
-	<version>1.4.6</version>
+	<version>1.5.0-preview</version>
 	<packaging>jar</packaging>
 
 	<name>apijson-fastjson2</name>
@@ -39,12 +39,12 @@
 		<dependency>
 			<groupId>com.github.APIJSON</groupId>
 			<artifactId>APIJSON</artifactId>
-			<version>8.4.5</version>
+			<version>8.5.0-preview</version>
 		</dependency>
 		<dependency>
 			<groupId>com.github.APIJSON</groupId>
 			<artifactId>apijson-framework</artifactId>
-			<version>8.4.6</version>
+			<version>8.5.0-preview</version>
 		</dependency>
 		<dependency>
 			<groupId>com.alibaba.fastjson2</groupId>
